@@ -48,3 +48,5 @@ part:panel_r1 a made:SolarArray , made:Component ;
 <https://qualia.poiesis.org/entities/orbital-comms-sat> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/orbital-comms-sat> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/orbital-comms-sat#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/orbital-comms-sat#socket-stocking-aref> .
