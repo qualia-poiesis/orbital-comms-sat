@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 44096,
-    "path": "\\\\?\\C:\\github\\synth\\production\\orbital-comms-sat-20261203-a\\orbital-comms-sat.10d",
+    "path": "\\/?/<workspace>/synth/production/orbital-comms-sat-20261203-a/orbital-comms-sat.10d",
     "sha256": "4340bfe07d4a7767a5f31ab697f9348957c02f2a853ee53fb0e21392680a660f"
   },
   "textures": {

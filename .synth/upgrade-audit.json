@@ -1,7 +1,7 @@
 {
   "slug": "orbital-comms-sat",
   "root_kind": "poiesis",
-  "local_path": "C:\\github\\poiesis\\orbital-comms-sat",
+  "local_path": "<workspace>\poiesis\\orbital-comms-sat",
   "target_github_repo": "https://github.com/qualia-poiesis/orbital-comms-sat",
   "family_id": "cosmic_orbital_m0",
   "batch_wave": "Wave 7 — M0 Cosmic, Space-Weather & Orbital Manifolds",
