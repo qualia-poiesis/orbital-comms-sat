@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 740544,
-    "path": "\\\\?\\C:\\github\\poiesis\\orbital-comms-sat\\dist\\orbital-comms-sat.10d",
+    "path": "orbital-comms-sat/dist/orbital-comms-sat.10d",
     "sha256": "11ae14a290d23178e444326a914a55bbecf7417e533c0aa4993dee57b473e5af"
   },
   "textures": {
     "asset_key": "outputs/orbital-comms-sat.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\orbital-comms-sat\\dist\\orbital-comms-sat.hmc",
+    "hmc_path": "orbital-comms-sat/dist/orbital-comms-sat.hmc",
     "hmc_sha256": "d44ff36299db6f9d755efaf5894e1489d1c38670bb1de49da53347f34637de2d",
     "requested": 0,
     "resident": 0
